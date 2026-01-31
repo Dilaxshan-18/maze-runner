@@ -32,25 +32,24 @@ maze-runner/
 │
 └── README.md
 
-Technologies Used
-
-C Programming Language
-Standard C Library
-File handling
-Random number generation
-Modular programming with header files
+Technologies Used:
+  C Programming Language
+  Standard C Library
+  File handling
+  Random number generation
+  Modular programming with header files
 
 Game Description
 
-The game contains:
-3 floors
-A fixed-size maze per floor
-Three players: A, B and C
-One hidden flag
+ The game contains:
+   3 floors
+   A fixed-size maze per floor
+   Three players: A, B and C
+  One hidden flag
 Static maze objects:
-Walls
-Stairs
-Poles
+  Walls
+  Stairs
+  Poles
 Players take turns rolling dice and moving inside the maze until one player captures the flag.
 
 How to Compile and Run
